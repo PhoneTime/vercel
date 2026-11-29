@@ -54,6 +54,104 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "phone-dropped-in-water-what-to-do",
+    title: "Phone dropped in water? What to do, and what not to do",
+    description: "Your phone went in the pool, the sink or the toilet. What to do in the first 10 minutes, what not to do, and when it needs a repair.",
+    date: "2026-11-29",
+    read: "5 min read",
+    Body: () => (
+      <>
+        <p>
+          Summer in Melbourne means pools, beaches and phones in pockets that get wet. A phone that went for a swim is one of the most urgent jobs I see, because what you do in the first few minutes matters more than anything else.
+        </p>
+        <p>
+          Most phones today have some water resistance when they leave the factory, but that resistance weakens with age, after drops, and after a screen or battery replacement. It is not a promise that your phone will survive a swim. Treat every wet phone as urgent, even if it still turns on.
+        </p>
+
+        <h2>Do this first — in the first 10 minutes</h2>
+        <ul>
+          <li><b>Take it out of the water straight away.</b> The longer it stays in, the further water gets inside.</li>
+          <li><b>Turn it off.</b> Hold the power button and switch it off. Do not keep using it to check if it still works — power running through wet parts is what causes short circuits and corrosion.</li>
+          <li><b>Take it out of the case and dry the outside.</b> Use a soft, lint-free cloth or towel. Dry the screen, the back, and around the buttons.</li>
+          <li><b>Take the SIM tray out.</b> Gently remove the SIM tray and dry the area. Leave the tray out so air can get in. Keep the SIM somewhere safe and dry.</li>
+          <li><b>Hold it upright and let it drain.</b> Let any water run out of the charging port and speaker holes. Do not shake it hard.</li>
+          <li><b>Leave it off and let it dry.</b> Put it on a dry towel in a well-ventilated room, screen facing up, and leave it alone for at least a few hours — ideally overnight — before you try to turn it on again.</li>
+        </ul>
+        <p>
+          If it was salt water, chlorinated pool water or soapy water, it is more urgent than fresh water. Those liquids corrode parts much faster. Rinse the outside briefly with clean fresh water only if you can do it without pushing more water inside, then dry it and get it checked as soon as you can.
+        </p>
+
+        <h2>What not to do</h2>
+        <ul>
+          <li><b>Don&apos;t charge it.</b> Do not plug in a cable or put it on a wireless charger while it is wet. iPhones may show a “liquid detected” warning and pause charging — that warning is there for a reason. Charging a wet phone can short the charging port and the board inside.</li>
+          <li><b>Don&apos;t put it in rice.</b> Rice does not dry the inside of a phone, and small grains and dust can get stuck in the charging port and speaker. Apple specifically advises against putting an iPhone in rice.</li>
+          <li><b>Don&apos;t use a hair dryer, heater or oven.</b> Hot air can push moisture further inside and damage the battery and screen.</li>
+          <li><b>Don&apos;t use compressed air.</b> It can force water deeper into the phone.</li>
+          <li><b>Don&apos;t press buttons repeatedly or tap the phone hard.</b> Every press can push water further in.</li>
+          <li><b>Don&apos;t open it yourself.</b> Opening a phone without the right tools and adhesive usually breaks the seal and can damage the screen and battery.</li>
+        </ul>
+
+        <h2>What happens inside a wet phone</h2>
+        <p>
+          Water itself is not always the killer — corrosion is. Even after the outside feels dry, moisture left inside slowly corrodes connectors and the main board. That is why a phone can work fine for a day or two after a swim, then start acting up a week later.
+        </p>
+        <p>Watch for these signs in the days after it got wet:</p>
+        <ul>
+          <li>The screen flickers, has lines, or goes dark in patches.</li>
+          <li>The phone charges only sometimes, or only at an angle.</li>
+          <li>The speakers sound muffled or crackly.</li>
+          <li>The phone gets hot, drains fast, or shuts down at 20 or 30 percent.</li>
+          <li>The camera fogs up from the inside, or photos look cloudy.</li>
+          <li>Face ID or the fingerprint sensor stops working.</li>
+        </ul>
+        <p>
+          If you see any of these, stop charging it and get it checked. The sooner water damage is treated, the better the chances — cleaning and drying the inside early can save a phone that would otherwise fail later.
+        </p>
+
+        <h2>Is it worth fixing?</h2>
+        <p>
+          It depends on how much water got in and how quickly it was treated. A phone that was only splashed and dried quickly may need nothing more than a check and a clean. A phone that was submerged, especially in salt or pool water, may need water damage treatment, and sometimes a new screen or battery as well.
+        </p>
+        <p>
+          I check everything when I arrive and confirm the price before starting, so there are no surprises. If the phone is not worth repairing, I will tell you that too.
+        </p>
+        <p>
+          If the phone will not turn on at all, do not keep trying to charge it. Leave it off and book a check — repeated charging attempts can do more damage.
+        </p>
+
+        <h2>When to get it checked straight away</h2>
+        <ul>
+          <li>It was fully submerged, even for a few seconds.</li>
+          <li>It was in salt water, pool water, soapy water or a drink other than water.</li>
+          <li>It will not turn on, or it turns on and then shuts down again.</li>
+          <li>You can see water under the camera lens or inside the screen.</li>
+          <li>It shows a liquid warning, or it only charges sometimes.</li>
+          <li>It was already cracked before it got wet — a cracked screen lets water straight inside.</li>
+        </ul>
+
+        <h2>Summer checklist</h2>
+        <ul>
+          <li>Keep your phone out of your pocket at the pool or beach. A bag in the shade is safer than a pocket by the water.</li>
+          <li>If you are taking photos near water, use a waterproof pouch.</li>
+          <li>Do not charge your phone with wet hands or a wet cable.</li>
+          <li>If it does get wet, turn it off first, then dry it — do not test it by plugging it in.</li>
+          <li>Back up your photos to iCloud or Google regularly, so a wet phone never means lost photos. <Link href="/guides/how-to-wipe-phone-before-selling-or-trading-in">This guide</Link> explains how to back up a phone.</li>
+        </ul>
+
+        <h2>Good to know</h2>
+        <p>
+          On newer iPhones, Settings may show an “unknown part” notice after a screen, battery or camera replacement. This is normal for replacement parts and does not affect function or how your phone works. <Link href="/guides/iphone-unknown-part-message-explained">Here&apos;s why it appears</Link>.
+        </p>
+        <p>
+          Phone not charging after it got wet? <Link href="/guides/phone-not-charging-what-to-check">This guide</Link> explains what to check, and <Link href="/guides/is-it-worth-replacing-iphone-battery">this guide</Link> explains how to tell if the battery is worn out.
+        </p>
+        <p>
+          Phone got wet, or not charging after a swim? I come to your home or work in Kilsyth and Melbourne&apos;s eastern suburbs, most repairs are done the same day, there&apos;s no travel fee and every repair has a {SITE.warranty}-day warranty. <Link href="/book">Book a repair</Link>, <Link href="/book?mode=quote">ask for a quote</Link> or call {SITE.phone}.
+        </p>
+      </>
+    ),
+  },
+  {
     slug: "scam-texts-black-friday-christmas-how-to-spot",
     title: "Delivery and shopping scam texts: how to spot them on your phone before Black Friday and Christmas",
     description: "How to spot fake parcel, payment and shopping texts in Australia, what the new “Unverified” sender label means, and what to do if you clicked a link.",
