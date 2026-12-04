@@ -54,6 +54,84 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "cracked-screen-safe-to-keep-using",
+    title: "Cracked screen? Is it safe to keep using your phone, and when does it become urgent",
+    description: "A cracked screen is not always an emergency — but some cracks are. How to tell the difference, what to do right now, and when to get it fixed.",
+    date: "2026-12-04",
+    read: "5 min read",
+    Body: () => {
+      const r = range("Screen")
+      return (
+        <>
+          <p>
+            A cracked screen is the most common repair I see, and the first question is almost always the same: can I keep using it, or do I need to fix it now? The honest answer is that it depends on the crack. Some cracked screens are fine for a while. Others are a countdown to a dead phone. Here is how to tell which one you have.
+          </p>
+
+          <h2>When a cracked screen is usually OK for now</h2>
+          <p>
+            If the crack is a single hairline, the glass is still in one piece, the touch works everywhere and the picture looks normal, the phone is usually safe to keep using in the short term. The screen is still doing its job — it is just ugly. A lot of people live with a crack like this for weeks while they decide what to do.
+          </p>
+          <p>
+            Even then, treat it gently. A cracked screen has lost some of its strength, so the next drop is much more likely to finish it off. And it no longer keeps water and dust out the way it used to.
+          </p>
+
+          <h2>When it becomes urgent</h2>
+          <p>
+            Get it fixed soon — don&apos;t wait — if you notice any of these:
+          </p>
+          <ul>
+            <li><b>Touch is not working properly.</b> Parts of the screen don&apos;t respond, or the phone taps and swipes on its own. This is called ghost touch, and it usually gets worse, not better.</li>
+            <li><b>Black spots, coloured lines or flickering.</b> That means the display underneath the glass is damaged, and it can spread until the screen goes dark.</li>
+            <li><b>Glass is flaking or coming away.</b> Loose shards can cut your finger or ear, and they let dust and moisture straight inside.</li>
+            <li><b>The screen is lifting away from the frame.</b> A drop can bend the frame or break the seal, and the screen can pop out completely.</li>
+            <li><b>The phone is getting hot or the battery is draining fast.</b> A damaged screen can draw extra power, and heat is never a good sign.</li>
+            <li><b>It got wet after the crack.</b> Even a splash can get inside through a cracked screen. <Link href="/guides/phone-dropped-in-water-what-to-do">This guide</Link> explains what to do with a wet phone.</li>
+          </ul>
+
+          <h2>What to do right now</h2>
+          <ul>
+            <li><b>Cover the crack with clear tape.</b> A layer of clear packing tape over the glass stops loose shards cutting your finger and keeps a bit of dust and moisture out. Replace it when it starts peeling.</li>
+            <li><b>Back up your photos and data.</b> A cracked screen can stop working with no warning. Back up to iCloud or Google now, while the touch still works.</li>
+            <li><b>Keep it dry.</b> Don&apos;t take a cracked phone into the bathroom, the pool or the rain. Water gets in through the crack far more easily than through an intact screen.</li>
+            <li><b>Don&apos;t press hard on the crack.</b> Pressing on a cracked area can spread the damage to the display underneath.</li>
+            <li><b>Skip the DIY repair kits.</b> A cheap kit and a YouTube video can turn a simple screen replacement into a broken connector or a phone that won&apos;t turn on. It usually ends up costing more than the repair would have.</li>
+          </ul>
+
+          <h2>Will the crack get worse?</h2>
+          <p>
+            Usually, yes. Glass cracks spread with heat, cold and everyday knocks — a phone left on a hot car dashboard in summer, or dropped once more, is often all it takes. Once the crack reaches the edge of the screen or crosses the display, touch problems and black spots often follow. Fixing it early is almost always cheaper than waiting until the screen stops working, because a dead screen can also mean a phone you can&apos;t back up.
+          </p>
+
+          <h2>Is it worth fixing?</h2>
+          <p>
+            For most phones from the last five or six years, yes. A screen replacement costs a fraction of a new phone, and you keep your photos, apps and settings exactly as they were. {r ? <>At Phone Time, iPhone screen replacements currently range from <b className="tnum">{money(r.min)}</b> to <b className="tnum">{money(r.max)}</b></> : <>Screen replacement prices vary by model</>}, with parts, labour and coming to your home included. <Link href="/guides/iphone-screen-repair-cost-melbourne">This guide</Link> breaks down iPhone screen prices by model, and every price is on the <Link href="/prices">price page</Link>. If your phone is very old or has other damage as well, I will tell you honestly if it is not worth fixing.
+          </p>
+
+          <h2>Quick checklist</h2>
+          <ul>
+            <li>Is the touch working everywhere, with no ghost taps?</li>
+            <li>Is the picture clear, with no black spots, lines or flickering?</li>
+            <li>Is the glass still in one piece, with nothing flaking off?</li>
+            <li>Has it stayed dry since the crack?</li>
+            <li>Have you backed up your photos and data?</li>
+            <li>If you answered no to any of these, get it checked sooner rather than later.</li>
+          </ul>
+
+          <h2>Good to know</h2>
+          <p>
+            On newer iPhones, Settings may show an “unknown part” notice after a screen replacement. This is normal for replacement parts and does not affect how your phone works. <Link href="/guides/iphone-unknown-part-message-explained">Here&apos;s why it appears</Link>.
+          </p>
+          <p>
+            Not sure which screen option suits your phone? <Link href="/guides/oled-vs-lcd-replacement-screens">This guide</Link> explains OLED and LCD replacement screens in plain words.
+          </p>
+          <p>
+            Cracked screen, or worried it is about to get worse? I come to your home or work in Kilsyth and Melbourne&apos;s eastern and south-eastern suburbs, most repairs are done the same day, there&apos;s no travel fee and every repair has a {SITE.warranty}-day warranty. <Link href="/book">Book a repair</Link>, <Link href="/book?mode=quote">ask for a quote</Link> or call {SITE.phone}.
+          </p>
+        </>
+      )
+    },
+  },
+  {
     slug: "phone-dropped-in-water-what-to-do",
     title: "Phone dropped in water? What to do, and what not to do",
     description: "Your phone went in the pool, the sink or the toilet. What to do in the first 10 minutes, what not to do, and when it needs a repair.",
