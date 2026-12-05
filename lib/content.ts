@@ -1,6 +1,9 @@
 import { SITE } from "@/lib/site"
 
 export const GALLERY = [
+  { src: "ipad-air-screen", alt: "iPad Air with a cracked corner, then with a new screen fitted", cap: "iPad Air", fix: "Screen replacement" },
+  { src: "iphone-15-pro-screen-nov24", alt: "iPhone 15 Pro screen replaced on-site, before and after", cap: "iPhone 15 Pro", fix: "Screen replacement" },
+  { src: "iphone-12-screen", alt: "iPhone 12 with a cracked screen and green display, then working after a new screen", cap: "iPhone 12", fix: "Screen replacement" },
   { src: "iphone-14-pro-max-battery", alt: "iPhone 14 Pro Max battery health at 79% before, a genuine Apple battery confirmed by the iPhone, and 100% maximum capacity after", cap: "iPhone 14 Pro Max", fix: "Battery replacement · 79% to 100%", fit: "contain" },
   { src: "iphone-14-pro-screen", alt: "iPhone 14 Pro with a lined, faulty display, then working after a new screen", cap: "iPhone 14 Pro", fix: "Screen replacement" },
   { src: "iphone-12-pro-back-glass", alt: "iPhone 12 Pro with shattered back glass, then with new back glass", cap: "iPhone 12 Pro", fix: "Back glass replacement" },
