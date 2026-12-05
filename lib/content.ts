@@ -75,6 +75,11 @@ export const GOOGLE = { rating: 5.0, count: 55 }
 
 /* Real Google reviews, word for word (long ones cut at a full stop), first name and initial only. */
 export const REVIEWS = [
+  { name: "Rick K.", text: "Henry repaired my Father's phone quickly and efficiently. Very happy to recommend Phone Time Phone Repairs' caring and professional services." },
+  { name: "JP", text: "Great service! Highly recommend!" },
+  { name: "Bobo L.", text: "Very reliable on-site repair service with fair prices and great technical skills. Highly recommended!" },
+  { name: "Wes H.", text: "Fast skilled and well priced!" },
+  { name: "Jan T.", text: "Henry from phone time phone repair came to my home and aided me with my phone problems. He was very polite and I will definitely use him again." },
   { name: "Maria R.", text: "Utterly exceptional, friendly and came to me on a SUNDAY night!!! The repair was so quick (I am very impressed with the professional setup he brought with him)." },
   { name: "Darren V.", text: "Great service! Called on a Saturday night and he arrived within half an hour and fixed it very quickly. Cannot recommend any higher!" },
   { name: "Jenni L.", text: "Very friendly and efficient. My iphone 11 screen replacement was done in 15mins. Would use this company again in the future. Thank you :)!" },
