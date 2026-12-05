@@ -71,7 +71,7 @@ export const SHOP = [
 ]
 
 /* Google rating: update the count now and then (or ask Claude to). */
-export const GOOGLE = { rating: 5.0, count: 48 }
+export const GOOGLE = { rating: 5.0, count: 55 }
 
 /* Real Google reviews, word for word (long ones cut at a full stop), first name and initial only. */
 export const REVIEWS = [
