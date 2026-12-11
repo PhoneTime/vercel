@@ -36,7 +36,7 @@ export default function Footer() {
           <p className="mt-4 leading-loose">
             {AREAS.slice(0, 14).map((a, i) => (
               <span key={a}>
-                <Link href={`/areas/${slug(a)}`} className="hover:text-white">{a}</Link>
+                <Link prefetch={false} href={`/areas/${slug(a)}`} className="hover:text-white">{a}</Link>
                 {i < 13 ? ", " : ""}
               </span>
             ))}{" "}

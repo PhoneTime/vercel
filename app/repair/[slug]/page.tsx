@@ -128,7 +128,7 @@ export default async function RepairPage({ params }: P) {
                 <h2 className="text-lg font-bold">Other {m.series} models</h2>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {siblings.map((s) => (
-                    <li key={s.model}><Link href={`/repair/${slug(s.model)}`} className="inline-block rounded-full border border-line bg-white px-3.5 py-1.5 text-[15px] hover:border-teal-400">{s.model}</Link></li>
+                    <li key={s.model}><Link prefetch={false} href={`/repair/${slug(s.model)}`} className="inline-block rounded-full border border-line bg-white px-3.5 py-1.5 text-[15px] hover:border-teal-400">{s.model}</Link></li>
                   ))}
                 </ul>
               </div>

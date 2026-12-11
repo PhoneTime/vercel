@@ -22,7 +22,7 @@ export default function GuidesPage() {
           <ul className="divide-y divide-line border-y border-line">
             {GUIDES.map((g) => (
               <li key={g.slug}>
-                <Link href={`/guides/${g.slug}`} className="group block py-7">
+                <Link prefetch={false} href={`/guides/${g.slug}`} className="group block py-7">
                   <h2 className="text-2xl font-bold tracking-tight group-hover:text-teal-700 sm:text-[28px]">{g.title}</h2>
                   <p className="mt-2 max-w-2xl text-lg text-muted2">{g.description}</p>
                   <p className="mt-3 text-sm text-muted2">{g.read}</p>
