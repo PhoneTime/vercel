@@ -54,6 +54,86 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "samsung-galaxy-screen-repair-cost-melbourne",
+    title: "How much does a Samsung Galaxy screen repair cost in Melbourne?",
+    description: "Real Samsung Galaxy screen replacement prices by model, why Galaxy screens cost what they do, and how to tell if yours is worth fixing.",
+    date: "2026-12-11",
+    read: "5 min read",
+    Body: () => {
+      const sModels = pick(["Galaxy S26 Ultra", "Galaxy S26", "Galaxy S25 Ultra", "Galaxy S25", "Galaxy S24 Ultra", "Galaxy S24", "Galaxy S23 Ultra", "Galaxy S23", "Galaxy S22 Ultra", "Galaxy S22", "Galaxy S21 Ultra", "Galaxy S21", "Galaxy S20 FE"])
+      const aModels = pick(["Galaxy A56", "Galaxy A36", "Galaxy A55", "Galaxy A35", "Galaxy A25", "Galaxy A54", "Galaxy A34", "Galaxy A53", "Galaxy A16 5G"])
+      const r = range("Screen", [...sModels, ...aModels])
+      return (
+        <>
+          <p>
+            If you have cracked the screen on a Samsung Galaxy, the first thing you want to know is what it will cost to fix. The honest answer is that it depends mostly on which Galaxy you have. {r ? <>At Phone Time, Galaxy screen replacements for the popular models below currently range from <b className="tnum">{money(r.min)}</b> to <b className="tnum">{money(r.max)}</b></> : <>Galaxy screen prices vary a lot by model</>}, with parts, labour and coming to your home included — there is no travel fee on top.
+          </p>
+          <p>
+            These prices come straight from my live price list, so they stay current. If your model is not listed here, every model is on the <Link href="/prices">price page</Link>, or you can <Link href="/book?mode=quote">ask for a quote</Link> and I will confirm the price before any work starts.
+          </p>
+
+          <h2>Galaxy S series screen prices</h2>
+          <PriceTable f="Screen" label="Screen replacement" models={sModels} />
+          <p>
+            The Ultra models sit at the top of the range because their screens are larger, brighter and more advanced, and the part itself costs more. A standard Galaxy S screen is usually a good step cheaper than the Ultra from the same year.
+          </p>
+
+          <h2>Galaxy A series screen prices</h2>
+          <PriceTable f="Screen" label="Screen replacement" models={aModels} />
+          <p>
+            Galaxy A screens generally cost less than S series screens, which makes most A series phones well worth repairing. If your A model is not in the table, check the <Link href="/prices">price page</Link> — some models are priced by quote because part prices move around.
+          </p>
+
+          <h2>Why Galaxy screens cost what they do</h2>
+          <h3>The display technology</h3>
+          <p>
+            Most Galaxy phones use AMOLED screens, where every pixel makes its own light. They look fantastic — deep blacks, bright colours — but the panel is the most expensive single part in the phone. When the glass cracks, the display underneath is often damaged too, even if you can still see a picture, so the whole screen assembly is replaced as one unit.
+          </p>
+          <h3>Your exact model</h3>
+          <p>
+            Samsung makes a lot of Galaxy models, and screens are not interchangeable between them. A Galaxy S24 screen does not fit an S24+ or an S23, and the fingerprint reader under the display has to line up exactly. That is why I always confirm your exact model before ordering a part — check Settings, then About phone, if you are not sure which one you have.
+          </p>
+          <h3>What else is damaged</h3>
+          <p>
+            A drop hard enough to crack the screen can also crack the back glass, bend the frame or damage the charging port. I check the whole phone when I arrive and confirm the total price before starting, so there are no surprises. If the frame is bent, a new screen may not sit flat or seal properly, and I will tell you that honestly rather than just fitting it.
+          </p>
+
+          <h2>Is it worth fixing?</h2>
+          <p>
+            For most Galaxy phones from the last five or six years, yes. A screen replacement costs a fraction of a new phone of the same quality, and you keep your photos, apps, messages and settings exactly as they were. It usually makes the most sense when the battery still lasts the day and everything else works.
+          </p>
+          <p>
+            It is worth thinking twice if the phone is very old, the battery is worn out as well, or there is other damage on top of the screen. In that case the repair bill can approach what the phone is worth, and I will say so plainly. If the battery is tired but the phone is otherwise good, doing the screen and battery in one visit is often good value.
+          </p>
+          <p>
+            Not sure whether your crack can wait? <Link href="/guides/cracked-screen-safe-to-keep-using">This guide</Link> explains which cracks are safe to live with for a while and which ones become urgent — black spots, coloured lines and ghost touch are the warning signs to watch for on a Galaxy.
+          </p>
+
+          <h2>Before the repair: quick checklist</h2>
+          <ul>
+            <li>Back up your photos and data to Google or a computer while the touch still works.</li>
+            <li>Confirm your exact model in Settings, then About phone, so the right part is ordered.</li>
+            <li>If glass is splintering, put clear tape over it so it does not cut your finger.</li>
+            <li>Keep the phone dry — a cracked screen lets water in far more easily.</li>
+            <li>Charge the phone if you can, so it can be tested properly after the repair.</li>
+            <li>Note your PIN or pattern; the phone needs to be unlocked to test touch and fingerprint after fitting.</li>
+          </ul>
+
+          <h2>Good to know</h2>
+          <p>
+            After a screen replacement, re-register your fingerprint in Settings if it feels less responsive than before — the reader sits under the new display and sometimes needs a fresh scan to work at its best.
+          </p>
+          <p>
+            A repaired phone should not be treated as water resistant the way it was when it left the factory. The original factory seal is broken during any screen repair, so keep it away from pools and heavy rain even if the model was originally rated for water resistance. <Link href="/guides/phone-dropped-in-water-what-to-do">This guide</Link> covers what to do if it does get wet.
+          </p>
+          <p>
+            Cracked Galaxy screen? I come to your home or work in Kilsyth and Melbourne&apos;s eastern and south-eastern suburbs, most repairs are done the same day, there&apos;s no travel fee and every repair has a {SITE.warranty}-day warranty. <Link href="/book">Book a repair</Link>, <Link href="/book?mode=quote">ask for a quote</Link> or call {SITE.phone}.
+          </p>
+        </>
+      )
+    },
+  },
+  {
     slug: "cracked-screen-safe-to-keep-using",
     title: "Cracked screen? Is it safe to keep using your phone, and when does it become urgent",
     description: "A cracked screen is not always an emergency — but some cracks are. How to tell the difference, what to do right now, and when to get it fixed.",
