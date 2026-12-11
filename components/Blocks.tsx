@@ -72,6 +72,7 @@ export function AreaLinks({ limit, current, items }: { limit?: number; current?:
       {list.map((a) => (
         <li key={a}>
           <Link
+            prefetch={false}
             href={`/areas/${slug(a)}`}
             className={`inline-block rounded-full border px-4 py-2 text-[15px] font-medium transition-colors ${a === current ? "border-ink bg-ink text-white" : "border-line bg-white hover:border-teal-400"}`}
           >

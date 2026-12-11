@@ -69,7 +69,7 @@ export default async function GuidePage({ params }: P) {
               <h2 className="text-lg font-bold">More guides</h2>
               <ul className="mt-3 space-y-3">
                 {others.map((o) => (
-                  <li key={o.slug}><Link href={`/guides/${o.slug}`} className="font-medium text-teal-800 hover:underline">{o.title}</Link></li>
+                  <li key={o.slug}><Link prefetch={false} href={`/guides/${o.slug}`} className="font-medium text-teal-800 hover:underline">{o.title}</Link></li>
                 ))}
               </ul>
             </div>
