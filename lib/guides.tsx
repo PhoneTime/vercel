@@ -54,6 +54,84 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "cracked-back-glass-leave-it-or-fix-it",
+    title: "Cracked back glass? Leave it or fix it",
+    description: "A cracked back panel is not always urgent, but it is not just cosmetic either. When a case is enough, when to fix it, and what back glass replacement costs.",
+    date: "2026-12-18",
+    read: "5 min read",
+    Body: () => {
+      const iphoneModels = pick(["iPhone 17 Pro Max", "iPhone 17 Pro", "iPhone 17", "iPhone 16 Pro Max", "iPhone 16 Pro", "iPhone 16", "iPhone 15 Pro Max", "iPhone 15 Pro", "iPhone 15", "iPhone 14 Pro", "iPhone 14", "iPhone 13", "iPhone 12", "iPhone 11"])
+      const galaxyModels = pick(["Galaxy S25 Ultra", "Galaxy S25", "Galaxy S24 Ultra", "Galaxy S24", "Galaxy S23 Ultra", "Galaxy S23", "Galaxy S22", "Galaxy S21"])
+      return (
+        <>
+          <p>
+            The screen survived the drop, but the back of the phone did not. It happens a lot: the phone lands flat, the display is fine, and the glass panel on the back is a spider web. The first question I get is whether it matters. The honest answer is that a cracked back is usually less urgent than a <Link href="/guides/cracked-screen-safe-to-keep-using">cracked screen</Link> — but it is not purely cosmetic either. Here is how to decide whether to leave it, cover it, or get it fixed.
+          </p>
+
+          <h2>When you can leave it for now</h2>
+          <p>
+            If the crack is a hairline or a small corner crack, no glass is missing or lifting, the cameras are untouched and everything still works, you can usually keep using the phone while you decide. Put a case on it straight away. A case holds the cracked glass together, keeps shards away from your hand, and stops the edges catching on your pocket and spreading.
+          </p>
+          <p>
+            Clear tape over the crack does a similar job if you do not have a case handy. Neither is a repair, but both buy you time safely — as long as none of the warning signs below apply.
+          </p>
+
+          <h2>When it should be fixed sooner</h2>
+          <ul>
+            <li><b>Glass is flaking, lifting or missing.</b> Loose shards can cut your hand, and a hole in the back lets dust and moisture straight onto the battery and circuit board.</li>
+            <li><b>The crack reaches a camera lens.</b> A cracked lens cover lets dust and moisture into the camera, and photos can go hazy. Fixing the back early can save the camera itself.</li>
+            <li><b>Wireless charging has stopped or become unreliable.</b> The charging coil sits just under the back glass. A hard drop can damage it, and loose glass over it does not help.</li>
+            <li><b>The back is bulging or the phone rocks on a flat table.</b> That can be a swollen battery pushing the panel out, not just crack damage. Stop charging it and get it checked.</li>
+            <li><b>It got wet.</b> A cracked back breaks the seal that keeps water out. Even rain or a splash can get inside far more easily than it should. <Link href="/guides/phone-dropped-in-water-what-to-do">This guide</Link> explains what to do with a wet phone.</li>
+            <li><b>You are about to sell or trade it in.</b> A cracked back is one of the first things buyers and trade-in programs check, and it usually lowers the offer by more than the repair costs. Compare the two figures before deciding — <Link href="/guides/how-to-wipe-phone-before-selling-or-trading-in">this guide</Link> covers preparing a phone for sale.</li>
+          </ul>
+
+          <h2>Why the back glass matters more than it looks</h2>
+          <p>
+            On most modern phones the back panel is glass for a reason: wireless charging does not work through a metal back. Under that glass sit the wireless charging coil, the battery and, on many models, the antennas. The panel also helps seal the phone against dust and water. Once it is cracked, that seal is broken, the phone is weaker against the next drop, and cracks tend to spread with heat, cold and everyday knocks — a hot car dashboard in summer is often all it takes.
+          </p>
+          <p>
+            The other thing people forget is the camera. The lenses sit in or beside the back glass, so a crack that looks harmless can creep across a lens over time. Checking that early is worthwhile.
+          </p>
+
+          <h2>What back glass replacement costs</h2>
+          <p>
+            Prices below come straight from my live price list, with parts, labour and coming to your home included — there is no travel fee on top. If your model is not listed, every model is on the <Link href="/prices">price page</Link>, or <Link href="/book?mode=quote">ask for a quote</Link> and I will confirm the price before any work starts.
+          </p>
+          <h3>iPhone back glass prices</h3>
+          <PriceTable f="Back glass" label="Back glass replacement" models={iphoneModels} />
+          <h3>Samsung Galaxy back glass prices</h3>
+          <PriceTable f="Back glass" label="Back glass replacement" models={galaxyModels} />
+          <p>
+            Galaxy back panels are generally cheaper to replace than iPhone ones, which makes most Galaxy phones an easy yes. On an older iPhone, weigh the repair against what the phone is worth and how the battery is holding up — if the battery is tired too, doing both in one visit is often good value. <Link href="/guides/is-it-worth-replacing-iphone-battery">This guide</Link> helps you check battery health. And if the front screen is cracked as well, I check the whole phone when I arrive and confirm the total before starting, so there are no surprises.
+          </p>
+
+          <h2>Quick checklist</h2>
+          <ul>
+            <li>Is any glass flaking, lifting or missing?</li>
+            <li>Does the crack reach a camera lens?</li>
+            <li>Does wireless charging still work, if you use it?</li>
+            <li>Is the back flat, with no bulging?</li>
+            <li>Has it stayed dry since the crack?</li>
+            <li>Have you backed up your photos and data?</li>
+            <li>If glass is loose, the crack reaches a lens, wireless charging has stopped, the back is bulging, or the phone has got wet, get it checked sooner rather than later. Otherwise, a case and a bit of time to decide is fine.</li>
+          </ul>
+
+          <h2>Good to know</h2>
+          <p>
+            A repaired phone should not be treated as water resistant the way it was when it left the factory. The original factory seal is broken during any back glass repair, so keep it away from pools and heavy rain even if the model was originally rated for water resistance.
+          </p>
+          <p>
+            After the repair, a decent case is the cheapest insurance there is — most cracked backs I see come from a single flat landing on concrete or tiles, exactly the drop a case is made for.
+          </p>
+          <p>
+            Cracked back glass, or not sure whether yours can wait? I come to your home or work in Kilsyth and Melbourne&apos;s eastern and south-eastern suburbs, most repairs are done the same day, there&apos;s no travel fee and every repair has a {SITE.warranty}-day warranty. <Link href="/book">Book a repair</Link>, <Link href="/book?mode=quote">ask for a quote</Link> or call {SITE.phone}.
+          </p>
+        </>
+      )
+    },
+  },
+  {
     slug: "samsung-galaxy-screen-repair-cost-melbourne",
     title: "How much does a Samsung Galaxy screen repair cost in Melbourne?",
     description: "Real Samsung Galaxy screen replacement prices by model, why Galaxy screens cost what they do, and how to tell if yours is worth fixing.",
