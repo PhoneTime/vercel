@@ -54,6 +54,102 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "ipad-cracked-screen-or-battery-is-it-worth-fixing",
+    title: "Cracked iPad screen or tired battery? Is it worth fixing?",
+    description: "iPads often outlast phones, so a cracked screen or worn battery does not always mean replacing the whole tablet. How to tell if yours is worth repairing, and what it costs.",
+    date: "2026-12-25",
+    read: "5 min read",
+    Body: () => {
+      const ipadModels = pick(["iPad (10th gen)", "iPad (9th gen)", "iPad Air (5th gen)", "iPad Air (4th gen)", "iPad mini (6th gen)", "iPad mini (5th gen)", "iPad Pro 11\" (4th gen)", "iPad Pro 11\" (3rd gen)", "iPad Pro 12.9\" (6th gen)", "iPad Pro 12.9\" (5th gen)"])
+      return (
+        <>
+          <p>
+            An iPad tends to stay in the family for years — school work, recipes on the kitchen bench, video calls with the grandparents, a second screen for work. So when the screen cracks or the battery stops lasting the day, the question I get is not just &ldquo;how much?&rdquo; but &ldquo;is it even worth fixing?&rdquo; Often the answer is yes, because the rest of the iPad is still perfectly good. Sometimes it is not. Here is how to tell the difference.
+          </p>
+
+          <h2>First, work out exactly which iPad you have</h2>
+          <p>
+            This matters more with iPads than with phones, because repair prices vary a lot between models. On the iPad itself, go to Settings, then General, then About — the model name is listed there. If the screen is too damaged to use, the model number (starting with A) is printed in small text on the back, and I can match it to the exact model for you.
+          </p>
+          <p>
+            The big price split is between the standard iPad and the Air, mini and Pro models. On the standard models the touch glass sits separately from the display underneath, so a cracked glass is a smaller, cheaper job. On most Air, mini and Pro models the glass and display are bonded together as one assembly, so the whole assembly is replaced and the part costs more. That is why two iPads with what looks like the same crack can have very different quotes.
+          </p>
+
+          <h2>Cracked screen: when to fix it sooner</h2>
+          <p>
+            A hairline crack with working touch can usually wait a little while, especially with a case on it — the same judgement call as a <Link href="/guides/cracked-screen-safe-to-keep-using">cracked phone screen</Link>. Get it looked at sooner if you notice any of these:
+          </p>
+          <ul>
+            <li><b>Glass is loose, lifting or missing.</b> The edges can cut fingers — a real concern if children use the iPad — and dust and moisture can get inside.</li>
+            <li><b>Touch is dead in places, or the iPad taps by itself.</b> That usually means the touch layer is damaged, not just the surface glass, and it tends to get worse.</li>
+            <li><b>Black spots, lines or flickering.</b> The display under the glass is damaged too, so waiting will not make it cheaper.</li>
+            <li><b>The frame is bent or a corner is crushed.</b> A bent frame puts pressure on a new screen, so I check the frame before quoting — sometimes it can be straightened, sometimes it changes the decision.</li>
+            <li><b>It is used for school or work every day.</b> A crack that spreads at the wrong moment costs more in disruption than fixing it at a time you choose.</li>
+          </ul>
+
+          <h2>Tired battery: the signs</h2>
+          <p>
+            Many iPads do not show a simple battery health percentage the way an iPhone does, so judge it by behaviour. A worn battery usually shows up as some combination of these:
+          </p>
+          <ul>
+            <li>It needs charging far more often than it used to, even for light use.</li>
+            <li>The percentage drops in big jumps, or it shuts down while still showing charge left.</li>
+            <li>It only really works while plugged in.</li>
+            <li>It charges very slowly, or the charge level goes backwards while you are using it.</li>
+          </ul>
+          <p>
+            One sign is different from the rest: if the screen is lifting away from the frame or the back looks bulged, the battery may be swelling. Stop charging it and get it checked promptly rather than pressing the screen back down. And before assuming it is the battery, try a different cable and charger — a <Link href="/guides/phone-not-charging-what-to-check">charging problem</Link> is not always a battery problem. The same thinking as my <Link href="/guides/is-it-worth-replacing-iphone-battery">iPhone battery guide</Link> applies here: a battery replacement only makes sense if the rest of the device still suits you.
+          </p>
+
+          <h2>The worth-it test</h2>
+          <p>
+            Repairing usually makes sense when most of these are true: the iPad still runs the apps you need and still receives software updates, the storage is not constantly full, everything else works (buttons, cameras, speakers, charging port, Wi-Fi), and the repair quote is well below the cost of a replacement you would actually be happy with. Because iPads are not replaced as often as phones, a screen or battery repair often buys several more years of use.
+          </p>
+          <p>
+            Replacing starts to make more sense when the iPad is old enough that apps you need no longer update, it is slow even after a restart and a clean-up, the storage is full with no room to move, or it needs several repairs at once — a screen plus a battery plus a charging port adds up quickly. In that case, put the money towards the replacement, and use <Link href="/guides/how-to-wipe-phone-before-selling-or-trading-in">this guide</Link> to move your data across and wipe the old one safely.
+          </p>
+          <p>
+            If you are in between, ask for the quote first and decide with the real number in front of you. There is no obligation either way.
+          </p>
+
+          <h2>What iPad screen and battery repairs cost</h2>
+          <p>
+            Prices below come straight from my live price list, with parts, labour and coming to your home included — there is no travel fee on top. If your model is not listed, every model is on the <Link href="/prices">price page</Link>, or <Link href="/book?mode=quote">ask for a quote</Link> and I will confirm the price before any work starts.
+          </p>
+          <h3>iPad screen replacement prices</h3>
+          <PriceTable f="Screen" label="Screen replacement" models={ipadModels} />
+          <h3>iPad battery replacement prices</h3>
+          <PriceTable f="Battery" label="Battery replacement" models={ipadModels} />
+          <p>
+            Notice the pattern: standard iPad screens sit at the affordable end, while Air, mini and Pro screens cost more because of that bonded display assembly. Battery replacement is the smaller job on every model, which is why a good iPad with a tired battery is usually an easy yes.
+          </p>
+
+          <h2>Quick checklist</h2>
+          <ul>
+            <li>Which exact model is it? (Settings, General, About — or the A-number on the back.)</li>
+            <li>Is any glass loose or missing, and does touch still work everywhere?</li>
+            <li>Are there black spots or lines, or is it glass damage only?</li>
+            <li>Does the battery last the day, drop in jumps, or shut down early?</li>
+            <li>Is the screen lifting or the back bulging? If so, stop charging it and get it checked.</li>
+            <li>Does it still run your apps, receive updates and have storage to spare?</li>
+            <li>Have you backed up your photos and documents?</li>
+          </ul>
+
+          <h2>Good to know</h2>
+          <p>
+            Back up before any repair, even though your data normally stays exactly where it is. A backup in iCloud or on a computer takes a few minutes and removes the worry entirely — and it is worth having before a cracked screen gets worse, not just before a repair.
+          </p>
+          <p>
+            After the repair, a case with a raised edge around the screen is the cheapest protection there is. Most cracked iPad screens I see come from a fall off a couch, bed or bench onto tiles or floorboards, which is exactly the drop a decent case is made for. If children carry the iPad around, a foam kids&apos; case with a handle is money well spent.
+          </p>
+          <p>
+            Cracked iPad screen, tired battery, or not sure whether yours is worth fixing? I come to your home or work in Kilsyth and Melbourne&apos;s eastern and south-eastern suburbs, most repairs are done the same day, there&apos;s no travel fee and every repair has a {SITE.warranty}-day warranty. <Link href="/book">Book a repair</Link>, <Link href="/book?mode=quote">ask for a quote</Link> or call {SITE.phone}.
+          </p>
+        </>
+      )
+    },
+  },
+  {
     slug: "cracked-back-glass-leave-it-or-fix-it",
     title: "Cracked back glass? Leave it or fix it",
     description: "A cracked back panel is not always urgent, but it is not just cosmetic either. When a case is enough, when to fix it, and what back glass replacement costs.",
