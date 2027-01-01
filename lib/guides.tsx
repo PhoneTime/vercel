@@ -54,6 +54,92 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "how-to-choose-phone-case-and-screen-protector",
+    title: "How to choose a phone case and screen protector that actually protect",
+    description: "A case and screen protector only help if they fit your exact model and work together. What to look for, what to skip, and the fitting mistakes to avoid.",
+    date: "2027-01-01",
+    read: "5 min read",
+    Body: () => {
+      return (
+        <>
+          <p>
+            Most cracked screens I see were not unprotected phones — they were phones with a case that was too thin, a screen protector that had already cracked weeks earlier, or a case and protector that fought each other until one of them lifted. A good case and protector together cost far less than a <Link href="/guides/iphone-screen-repair-cost-melbourne">screen replacement</Link>, but only if you choose them for your exact phone and the way you actually use it. Here is what I look for.
+          </p>
+
+          <h2>Start with the exact model</h2>
+          <p>
+            Cases and protectors are not interchangeable between similar models. A case for a standard model will not sit properly on the Pro or Plus version, camera cut-outs move every generation, and buttons and charging ports shift by millimetres that matter. Check your exact model in Settings before you buy — on an iPhone it is under General, then About; on a Samsung Galaxy it is under About phone. If the listing just says it fits a whole series, be suspicious.
+          </p>
+          <p>
+            This matters even more for screen protectors. A protector cut slightly too wide will lift at the edges when the case goes on, and one cut too narrow leaves the curved edge of the glass exposed, which is exactly where cracks usually start.
+          </p>
+
+          <h2>What makes a case protective</h2>
+          <ul>
+            <li><b>A raised lip around the screen.</b> Lay the phone face down on a flat table: the case edge, not the glass, should touch the surface. That small lip is what saves the screen in a flat landing.</li>
+            <li><b>Raised protection around the cameras.</b> Camera lenses stick out on most modern phones. The case should sit proud of the lenses, or have a raised ring around them, so the lenses are not the first thing to hit the ground.</li>
+            <li><b>Some give in the corners.</b> Corners usually hit first. A case with slightly softer, thicker corners absorbs more of the impact than a hard shell of the same thickness. Very thin &quot;barely there&quot; cases mostly protect against scratches, not drops.</li>
+            <li><b>A grip you can actually hold.</b> The best case is the one that stays on the phone. If it is slippery, bulky in your pocket or hard to get out of a car mount, you will take it off — and that is when phones get dropped.</li>
+            <li><b>Buttons and ports that still work properly.</b> Mushy buttons, a charging cut-out too small for your cable, or a case that blocks wireless charging will annoy you every day. If you use magnetic chargers or mounts, check the case is made for them rather than hoping it works through a thick back.</li>
+          </ul>
+          <p>
+            Be wary of drop-height claims on the box. There is no single standard behind most of them, and a phone can survive a big drop onto carpet and crack from a short fall onto tiles. Judge a case by the lip, the corners and the fit, not the marketing number.
+          </p>
+
+          <h2>Tempered glass or film?</h2>
+          <p>
+            For most people I recommend a tempered glass screen protector. It feels like the screen itself, resists scratches from keys and coins, and when it takes a hit it cracks instead of your screen — that crack is the protector doing its job, and it is cheap to replace. Look for one described as case-friendly, meaning it is cut slightly smaller so the case lip does not push its edges up.
+          </p>
+          <p>
+            Thin plastic film still has a place. On phones with strongly curved screen edges, film wraps around the curve where flat glass cannot, and some people prefer it because it adds almost no thickness. The trade-off is that film scratches more easily, feels less smooth, and gives less protection against a direct impact.
+          </p>
+          <p>
+            Matte and privacy protectors are a matter of taste, with real trade-offs: matte cuts glare but can make the screen look slightly grainy, and privacy glass dims the screen from the side but also makes it darker and less clear straight on. If you choose either, expect to turn your brightness up, which uses more battery.
+          </p>
+
+          <h2>Two fit problems to check</h2>
+          <h3>Under-screen fingerprint readers</h3>
+          <p>
+            Many Samsung Galaxy and other Android phones read your fingerprint through the display. A thick or poorly fitted protector can make unlocking slower or unreliable. If that happens, first re-register your fingerprint with the protector on — that fixes it most of the time. If it is still poor, the protector itself is the problem, and a thinner one made for your exact model is the answer. <Link href="/guides/samsung-galaxy-screen-repair-cost-melbourne">This guide</Link> explains why Galaxy screens cost what they do if the worst happens anyway.
+          </p>
+          <h3>Case and protector lifting each other</h3>
+          <p>
+            If the edges of your protector keep lifting or bubbling a day after fitting, the case is usually pushing on it. That is a sizing mismatch, not bad luck. A case-friendly protector, fitted before the case goes on and left to settle, solves most of it. Dust trapped underneath causes the other common failure — a bubble that never goes away — so fit the protector in a steamy bathroom after a shower, clean the screen properly first, and use the dust-removal sticker most kits include.
+          </p>
+
+          <h2>When to replace them</h2>
+          <p>
+            A cracked screen protector should be replaced promptly. Once it has cracked, it has spent its protection, the cracks can let grit scratch the real screen underneath, and loose edges catch on pockets and lift further. The same goes for a case that has stretched, split at a corner or gone loose — a loose case can pop off in the very drop it was meant to soften. And if the back of your phone is already cracked, a case holds the glass together and keeps shards away from your hand while you decide; <Link href="/guides/cracked-back-glass-leave-it-or-fix-it">this guide</Link> covers when that can wait and when it cannot.
+          </p>
+          <p>
+            One more habit worth having: take the case off every few weeks and wipe out the grit that collects inside it. Sand trapped between a case and the phone scratches the back and frame slowly, and it is the most common damage I see on phones that were &quot;always in a case&quot;.
+          </p>
+
+          <h2>Quick checklist</h2>
+          <ul>
+            <li>Confirm your exact model in Settings before buying either item.</li>
+            <li>Choose a case with a raised lip around the screen and cameras.</li>
+            <li>Look for thicker, slightly softer corners rather than the thinnest shell.</li>
+            <li>Pick a case-friendly tempered glass protector for most phones; film for strongly curved edges.</li>
+            <li>Check wireless charging, magnetic mounts, buttons and your charging cable all still work.</li>
+            <li>Fit the protector on a properly cleaned, dust-free screen, then put the case on.</li>
+            <li>Re-register your fingerprint if unlocking feels slower with the protector on.</li>
+            <li>Replace a cracked protector and a loose or split case straight away.</li>
+            <li>Take the case off now and then and clean out trapped grit.</li>
+          </ul>
+
+          <h2>Good to know</h2>
+          <p>
+            No case or protector makes a phone unbreakable. They shift the odds in your favour for the common drops — off a bench, out of a pocket, onto tiles — but a corner landing on concrete can still crack a screen through both. If that happens, <Link href="/guides/cracked-screen-safe-to-keep-using">this guide</Link> explains which cracks are safe to live with for a while and which become urgent, and the <Link href="/prices">price page</Link> shows what a repair would cost for your model. If you are choosing between screen options after a repair, <Link href="/guides/oled-vs-lcd-replacement-screens">OLED vs LCD</Link> is worth a read before you decide.
+          </p>
+          <p>
+            Cracked screen, or not sure which case or protector suits your phone? I come to your home or work in Kilsyth and Melbourne&apos;s eastern and south-eastern suburbs, most repairs are done the same day, there&apos;s no travel fee and every repair has a {SITE.warranty}-day warranty. <Link href="/book">Book a repair</Link>, <Link href="/book?mode=quote">ask for a quote</Link> or call {SITE.phone}.
+          </p>
+        </>
+      )
+    },
+  },
+  {
     slug: "cracked-back-glass-leave-it-or-fix-it",
     title: "Cracked back glass? Leave it or fix it",
     description: "A cracked back panel is not always urgent, but it is not just cosmetic either. When a case is enough, when to fix it, and what back glass replacement costs.",
